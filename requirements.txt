@@ -1,0 +1,20 @@
+# 数值计算与数据处理
+numpy
+pandas
+
+# 图像处理
+opencv-python
+pillow
+
+# 深度学习
+torch
+torchvision
+
+# 评估与可视化
+scikit-learn
+matplotlib
+seaborn
+tqdm
+
+# 演示界面（后续阶段使用）
+streamlit
